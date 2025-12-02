@@ -1,0 +1,27 @@
+body{
+    background-color: gray;
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(184, 189, 189);
+    padding: 30px;
+    margin-top: 190px;
+    border-bottom: 8px solid rgb(0, 0, 0);
+    width: 350px;
+}
+
+h3, p, h4{
+   text-align: center;
+   margin-left: 10px;
+}
+
+.logo_png{
+    width: 170px;
+    height: 170px;
+}
+
